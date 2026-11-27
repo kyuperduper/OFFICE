@@ -393,7 +393,7 @@
       '<span class="stat"><b>' + ok + '</b> 정상</span>' +
       (pending ? '<span class="stat stat--warn"><b>' + pending + '</b> 연결 대기</span>' : "") +
       (soonest !== null
-        ? '<span class="stat"><b>' + esc(untilText(soonest, kstNowMs())) + '</b> 다음 실행</span>'
+        ? '<span class="stat">다음 실행 <b>' + esc(untilText(soonest, kstNowMs())) + '</b></span>'
         : "");
     $("#routineStats").innerHTML = html;
   }
@@ -523,6 +523,7 @@
     $("#pinInput").value = "";
     $("#pinConfirm").value = "";
     $("#pinConfirm").hidden = !!cfg;
+    $("#pinConfirmLabel").hidden = !!cfg;
     $("#lockSkip").hidden = !!cfg;
     $("#lockMsg").textContent = "";
     $("#lockHint").hidden = false;

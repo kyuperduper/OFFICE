@@ -934,7 +934,7 @@ body.reduce-motion *::after {
   .map-note { font-size: 11px; }
 
   .chip { padding: 4px 8px; font-size: 10.5px; gap: 4px; }
-  .chip__state { font-size: 9.5px; }
+  .chip__state { display: none; }
   .hotspot { width: 30px; height: 30px; }
   .hs__ring::before { width: 23px; height: 23px; }
   .hs__ring::after { width: 10px; height: 10px; }
@@ -944,7 +944,6 @@ body.reduce-motion *::after {
 }
 
 @media (max-width: 400px) {
-  .chip__state { display: none; }
   .legend { display: none; }
 }
 

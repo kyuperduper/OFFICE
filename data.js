@@ -97,7 +97,7 @@ window.COCO_OFFICE = (function () {
         nextUp: "첫 배포 점검",
         lastActive: "01:52 · 오피스 맵 적용",
         queue: ["첫 배포 점검", "잠금 화면 문구 다듬기"],
-        spot: { x: 77, y: 47, side: "right" }
+        spot: { x: 79, y: 49, side: "right" }
       },
       {
         id: "lounge",

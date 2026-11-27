@@ -7,6 +7,13 @@
 <meta name="description" content="코코 비서실 — 5개 파트가 일하는 오피스 맵과 자동 루틴 현황판." />
 <meta name="color-scheme" content="light" />
 <meta name="theme-color" content="#FAF4E9" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="코코 비서실 본부" />
+<meta property="og:title" content="코코 비서실 본부" />
+<meta property="og:description" content="5개 파트가 일하는 오피스 맵과 자동 루틴 현황판." />
+<meta property="og:url" content="https://kyuperduper.github.io/OFFICE/" />
+<meta property="og:image" content="https://kyuperduper.github.io/OFFICE/assets/office-map.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
 <link rel="stylesheet" href="styles.css" />
 </head>
@@ -29,7 +36,7 @@
       <label class="sr-only" for="pinInput">PIN</label>
       <input class="pin" id="pinInput" name="pin" type="password" inputmode="numeric"
              pattern="[0-9]*" maxlength="6" placeholder="••••" autocomplete="off" />
-      <label class="sr-only" for="pinConfirm">PIN 확인</label>
+      <label class="sr-only" for="pinConfirm" id="pinConfirmLabel">PIN 확인</label>
       <input class="pin" id="pinConfirm" name="pinConfirm" type="password" inputmode="numeric"
              pattern="[0-9]*" maxlength="6" placeholder="한 번 더" autocomplete="off" hidden />
       <button class="btn btn--primary" type="submit" id="lockSubmit">들어가기</button>
