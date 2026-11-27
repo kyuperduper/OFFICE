@@ -113,10 +113,12 @@
 
   function dayWord(msKst, nowKst) {
     var diff = Math.floor(msKst / DAY) - Math.floor(nowKst / DAY);
+    var wd = WEEKDAY[new Date(msKst).getUTCDay()] + "요일";
     if (diff === 0) { return "오늘"; }
     if (diff === -1) { return "어제"; }
+    if (diff <= -2) { return "지난 " + wd; }
     if (diff === 1) { return "내일"; }
-    return WEEKDAY[new Date(msKst).getUTCDay()] + "요일";
+    return wd;
   }
 
   function untilText(msKst, nowKst) {
