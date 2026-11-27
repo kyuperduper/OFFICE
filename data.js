@@ -55,7 +55,7 @@ window.COCO_OFFICE = (function () {
         nextUp: "아침 브리핑 초안 검토",
         lastActive: "04:44 · 아침 브리핑 발행",
         queue: ["아침 브리핑 초안 검토", "이번 주 회고 안건 모으기"],
-        spot: { x: 48, y: 43, side: "above" }
+        spot: { x: 49, y: 42, side: "above" }
       },
       {
         id: "board",
@@ -69,7 +69,7 @@ window.COCO_OFFICE = (function () {
         nextUp: "주간 회의 안건 확정",
         lastActive: "어제 20:00 · 주간 회의 마감",
         queue: ["주간 회의 안건 1건"],
-        spot: { x: 28, y: 42, side: "below" }
+        spot: { x: 28, y: 41, side: "below" }
       },
       {
         id: "calendar",
@@ -83,7 +83,7 @@ window.COCO_OFFICE = (function () {
         nextUp: "연결되면 오늘 일정부터 정리",
         lastActive: "연결 전 · 샘플 일정만 표시",
         queue: ["캘린더 연결", "이동 시간 계산 규칙 정하기"],
-        spot: { x: 70, y: 33, side: "right" }
+        spot: { x: 69, y: 37, side: "right" }
       },
       {
         id: "studio",
@@ -97,7 +97,7 @@ window.COCO_OFFICE = (function () {
         nextUp: "첫 배포 점검",
         lastActive: "01:52 · 오피스 맵 적용",
         queue: ["첫 배포 점검", "잠금 화면 문구 다듬기"],
-        spot: { x: 80, y: 47, side: "right" }
+        spot: { x: 77, y: 47, side: "right" }
       },
       {
         id: "lounge",
@@ -111,7 +111,7 @@ window.COCO_OFFICE = (function () {
         nextUp: "주말 아이디어 카드 1장",
         lastActive: "어제 22:10 · 아이디어 메모",
         queue: ["주말 아이디어 카드"],
-        spot: { x: 50, y: 68, side: "below" }
+        spot: { x: 50, y: 69, side: "below" }
       }
     ],
 

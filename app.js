@@ -132,6 +132,7 @@
     }
     var days = Math.floor(diff / DAY);
     var hh = Math.round((diff - days * DAY) / HOUR);
+    if (hh >= 24) { days += 1; hh -= 24; }
     return hh === 0 ? days + "일 후" : days + "일 " + hh + "시간 후";
   }
 
@@ -264,6 +265,7 @@
       closeBtn.addEventListener("click", function () {
         panel.classList.remove("is-open");
         clearSelection();
+        renderPanel(null);
       });
     }
   }
@@ -602,7 +604,6 @@
     });
 
     $("#lockSkip").addEventListener("click", function () {
-      store.set("cocoOffice.lock.skipped", "1");
       showApp();
     });
 
@@ -721,6 +722,7 @@
       if (panel && panel.classList.contains("is-open")) {
         panel.classList.remove("is-open");
         clearSelection();
+        renderPanel(null);
         if (lastTrigger && lastTrigger.focus) { lastTrigger.focus(); }
       }
     });
