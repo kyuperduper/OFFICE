@@ -11,6 +11,16 @@
   시간은 모두 KST(Asia/Seoul) 기준으로 계산합니다.
 - **움직임 ON/OFF** — 캐릭터 배지의 움직임을 끕니다. `prefers-reduced-motion`도 따릅니다.
 
+## 문서
+
+더 자세한 내용은 `docs/`에 정리해 두었습니다.
+
+- [기술 스택](docs/TECH_STACK.md) — 무의존성 Vanilla HTML5/CSS3/JS, Web Crypto PIN 해싱, localStorage,
+  이미지 포맷, GitHub Pages 배포, `COCO_OFFICE.emit()` 연동 인터페이스
+- [설계서](docs/ARCHITECTURE.md) — 파일 구조, 데이터 → 화면 파이프라인, 지도 좌표 오버레이와 패널/시트,
+  KST 시간 계산, PIN 잠금 보안 아키텍처, 외부 데이터 확장 포인트
+- [기획서](docs/PRD.md) — 목적과 컨셉, 핵심 사용자 여정, 기능·비기능 요구사항, 개인정보 원칙, 확장 방향
+
 ## 구조
 
 ```
@@ -19,6 +29,7 @@ styles.css      따뜻한 우드톤 스타일
 app.js          그리기 · 시간 계산 · 잠금
 data.js         ← 모든 내용(파트·루틴·상태)은 여기 한 곳에
 assets/         office-map.webp / .jpg · favicon.svg
+docs/           기술 스택 · 설계서 · 기획서
 ```
 
 ### 내용 바꾸기
