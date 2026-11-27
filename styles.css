@@ -798,6 +798,7 @@ img { max-width: 100%; }
 .field-row { display: flex; gap: 7px; flex-wrap: wrap; }
 .field {
   flex: 1 1 120px;
+  min-width: 0;
   height: 40px;
   padding: 0 11px;
   border: 1.5px solid var(--line);
